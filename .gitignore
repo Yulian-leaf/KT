@@ -1,0 +1,23 @@
+﻿# OS / Editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VS Code / Visual Studio
+.vscode/
+.vs/
+
+# C/C++ build artifacts
+*.exe
+*.obj
+*.o
+*.out
+
+# Common outputs
+**/output/
+.cph/
+
+# Auto-added by git-init-push.ps1 to avoid GitHub 100MB limit
+# (these files were detected as too large to push)
+
+process/pnn_pretrain_data.pkl

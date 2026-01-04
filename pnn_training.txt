@@ -1,0 +1,132 @@
+2025-08-21 00:14:32,270 INFO: Codebert and Pnn Pretrain Begin... 
+2025-08-21 00:14:32,292 INFO: using device cuda 
+2025-08-21 00:14:36,141 INFO: Epoch 0/100 
+2025-08-21 00:15:30,425 INFO: Codebert and Pnn Pretrain Begin... 
+2025-08-21 00:15:30,447 INFO: using device cuda 
+2025-08-21 00:15:33,045 INFO: Epoch 0/100 
+2025-08-21 00:22:10,555 INFO: Train Loss: 0.1739, Accuracy: 0.9317, AUC: 0.9765 
+2025-08-21 00:22:26,627 INFO: Test Loss: 0.1789, Accuracy: 0.9314, AUC: 0.9839 
+2025-08-21 00:22:26,628 INFO: Validation loss decreased (inf --> -0.983930). Saving model ... 
+2025-08-21 00:22:27,203 INFO: Epoch 1/100 
+2025-08-21 00:29:03,829 INFO: Train Loss: 0.1537, Accuracy: 0.9399, AUC: 0.9817 
+2025-08-21 00:29:19,911 INFO: Test Loss: 0.1995, Accuracy: 0.9241, AUC: 0.9828 
+2025-08-21 00:29:19,912 INFO: EarlyStopping counter: 1 out of 10 
+2025-08-21 00:29:19,912 INFO: Epoch 2/100 
+2025-08-21 00:35:56,554 INFO: Train Loss: 0.1387, Accuracy: 0.9458, AUC: 0.9852 
+2025-08-21 00:36:12,629 INFO: Test Loss: 0.1777, Accuracy: 0.9249, AUC: 0.9806 
+2025-08-21 00:36:12,629 INFO: EarlyStopping counter: 2 out of 10 
+2025-08-21 00:36:12,629 INFO: Epoch 3/100 
+2025-08-21 00:42:49,449 INFO: Train Loss: 0.1262, Accuracy: 0.9505, AUC: 0.9878 
+2025-08-21 00:43:05,538 INFO: Test Loss: 0.2046, Accuracy: 0.9269, AUC: 0.9798 
+2025-08-21 00:43:05,538 INFO: EarlyStopping counter: 3 out of 10 
+2025-08-21 00:43:05,539 INFO: Epoch 4/100 
+2025-08-21 00:49:42,701 INFO: Train Loss: 0.1200, Accuracy: 0.9529, AUC: 0.9889 
+2025-08-21 00:49:58,805 INFO: Test Loss: 0.2097, Accuracy: 0.9228, AUC: 0.9778 
+2025-08-21 00:49:58,805 INFO: EarlyStopping counter: 4 out of 10 
+2025-08-21 00:49:58,805 INFO: Epoch 5/100 
+2025-08-21 00:51:51,504 INFO: Codebert and Pnn Pretrain Begin... 
+2025-08-21 00:51:51,528 INFO: using device cuda 
+2025-08-21 00:52:01,048 INFO: Codebert and Pnn Pretrain Begin... 
+2025-08-21 00:52:01,072 INFO: using device cuda 
+2025-08-21 00:52:03,698 INFO: Epoch 0/100 
+2025-08-21 00:58:41,122 INFO: Train Loss: 0.1739, Accuracy: 0.9317, AUC: 0.9765 
+2025-08-21 00:58:57,202 INFO: Test Loss: 0.1789, Accuracy: 0.9314, AUC: 0.9839 
+2025-08-21 00:58:57,203 INFO: Validation loss decreased (inf --> -0.983930). Saving model ... 
+2025-08-21 00:58:59,845 INFO: Epoch 1/100 
+2025-08-21 01:05:36,945 INFO: Train Loss: 0.1537, Accuracy: 0.9399, AUC: 0.9817 
+2025-08-21 01:05:53,047 INFO: Test Loss: 0.1995, Accuracy: 0.9241, AUC: 0.9828 
+2025-08-21 01:05:53,047 INFO: EarlyStopping counter: 1 out of 10 
+2025-08-21 01:05:53,047 INFO: Epoch 2/100 
+2025-08-21 01:12:29,715 INFO: Train Loss: 0.1387, Accuracy: 0.9458, AUC: 0.9852 
+2025-08-21 01:12:45,789 INFO: Test Loss: 0.1777, Accuracy: 0.9249, AUC: 0.9806 
+2025-08-21 01:12:45,789 INFO: EarlyStopping counter: 2 out of 10 
+2025-08-21 01:12:45,789 INFO: Epoch 3/100 
+2025-08-21 01:19:22,589 INFO: Train Loss: 0.1262, Accuracy: 0.9505, AUC: 0.9878 
+2025-08-21 01:19:38,672 INFO: Test Loss: 0.2046, Accuracy: 0.9269, AUC: 0.9798 
+2025-08-21 01:19:38,672 INFO: EarlyStopping counter: 3 out of 10 
+2025-08-21 01:19:38,672 INFO: Epoch 4/100 
+2025-08-21 01:26:15,568 INFO: Train Loss: 0.1200, Accuracy: 0.9529, AUC: 0.9889 
+2025-08-21 01:26:31,663 INFO: Test Loss: 0.2097, Accuracy: 0.9228, AUC: 0.9778 
+2025-08-21 01:26:31,663 INFO: EarlyStopping counter: 4 out of 10 
+2025-08-21 01:26:31,664 INFO: Epoch 5/100 
+2025-08-21 01:33:08,487 INFO: Train Loss: 0.1110, Accuracy: 0.9559, AUC: 0.9906 
+2025-08-21 01:33:24,566 INFO: Test Loss: 0.2355, Accuracy: 0.9218, AUC: 0.9770 
+2025-08-21 01:33:24,566 INFO: EarlyStopping counter: 5 out of 10 
+2025-08-21 01:33:24,566 INFO: Epoch 6/100 
+2025-08-21 01:40:01,408 INFO: Train Loss: 0.1029, Accuracy: 0.9597, AUC: 0.9918 
+2025-08-21 01:40:17,502 INFO: Test Loss: 0.2040, Accuracy: 0.9193, AUC: 0.9758 
+2025-08-21 01:40:17,502 INFO: EarlyStopping counter: 6 out of 10 
+2025-08-21 01:40:17,502 INFO: Epoch 7/100 
+2025-08-21 01:46:54,357 INFO: Train Loss: 0.0977, Accuracy: 0.9622, AUC: 0.9926 
+2025-08-21 01:47:10,433 INFO: Test Loss: 0.2641, Accuracy: 0.9198, AUC: 0.9748 
+2025-08-21 01:47:10,433 INFO: EarlyStopping counter: 7 out of 10 
+2025-08-21 01:47:10,433 INFO: Epoch 8/100 
+2025-08-21 01:53:47,363 INFO: Train Loss: 0.0933, Accuracy: 0.9627, AUC: 0.9933 
+2025-08-21 01:54:03,452 INFO: Test Loss: 0.3203, Accuracy: 0.9156, AUC: 0.9734 
+2025-08-21 01:54:03,453 INFO: EarlyStopping counter: 8 out of 10 
+2025-08-21 01:54:03,453 INFO: Epoch 9/100 
+2025-08-21 02:00:40,216 INFO: Train Loss: 0.0879, Accuracy: 0.9658, AUC: 0.9940 
+2025-08-21 02:00:56,295 INFO: Test Loss: 0.2572, Accuracy: 0.9221, AUC: 0.9735 
+2025-08-21 02:00:56,295 INFO: EarlyStopping counter: 9 out of 10 
+2025-08-21 02:00:56,295 INFO: Epoch 10/100 
+2025-08-21 02:07:33,424 INFO: Train Loss: 0.0837, Accuracy: 0.9679, AUC: 0.9945 
+2025-08-21 02:07:49,511 INFO: Test Loss: 0.2799, Accuracy: 0.9178, AUC: 0.9728 
+2025-08-21 02:07:49,511 INFO: EarlyStopping counter: 10 out of 10 
+2025-08-21 02:07:49,511 INFO: Early stopping 
+2025-08-21 02:07:49,805 INFO: best_epoch: 0 
+2025-08-21 02:07:49,805 INFO: val_loss: -0.9839297250511959 
+2025-08-21 02:07:49,810 INFO: testing .... 
+2025-08-21 02:08:05,896 INFO: Test Loss: 0.1830, Accuracy: 0.9302, AUC: 0.9837 
+2025-08-21 12:06:05,870 INFO: Codebert and Pnn Pretrain Begin... 
+2025-08-21 12:06:05,892 INFO: using device cuda 
+2025-08-21 12:06:33,151 INFO: Codebert and Pnn Pretrain Begin... 
+2025-08-21 12:06:33,176 INFO: using device cuda 
+2025-08-21 12:06:35,822 INFO: Epoch 0/100 
+2025-08-21 12:13:12,767 INFO: Train Loss: 0.1739, Accuracy: 0.9317, AUC: 0.9765 
+2025-08-21 12:13:28,836 INFO: Test Loss: 0.1789, Accuracy: 0.9314, AUC: 0.9839 
+2025-08-21 12:13:28,836 INFO: Validation loss decreased (inf --> -0.983930). Saving model ... 
+2025-08-21 12:13:31,501 INFO: Epoch 1/100 
+2025-08-21 12:20:08,187 INFO: Train Loss: 0.1537, Accuracy: 0.9399, AUC: 0.9817 
+2025-08-21 12:20:24,262 INFO: Test Loss: 0.1995, Accuracy: 0.9241, AUC: 0.9828 
+2025-08-21 12:20:24,262 INFO: EarlyStopping counter: 1 out of 10 
+2025-08-21 12:20:24,263 INFO: Epoch 2/100 
+2025-08-21 12:27:01,030 INFO: Train Loss: 0.1387, Accuracy: 0.9458, AUC: 0.9852 
+2025-08-21 12:27:17,101 INFO: Test Loss: 0.1777, Accuracy: 0.9249, AUC: 0.9806 
+2025-08-21 12:27:17,101 INFO: EarlyStopping counter: 2 out of 10 
+2025-08-21 12:27:17,102 INFO: Epoch 3/100 
+2025-08-21 12:33:53,514 INFO: Train Loss: 0.1262, Accuracy: 0.9505, AUC: 0.9878 
+2025-08-21 12:34:09,595 INFO: Test Loss: 0.2046, Accuracy: 0.9269, AUC: 0.9798 
+2025-08-21 12:34:09,595 INFO: EarlyStopping counter: 3 out of 10 
+2025-08-21 12:34:09,595 INFO: Epoch 4/100 
+2025-08-21 12:40:46,175 INFO: Train Loss: 0.1200, Accuracy: 0.9529, AUC: 0.9889 
+2025-08-21 12:41:02,259 INFO: Test Loss: 0.2097, Accuracy: 0.9228, AUC: 0.9778 
+2025-08-21 12:41:02,259 INFO: EarlyStopping counter: 4 out of 10 
+2025-08-21 12:41:02,259 INFO: Epoch 5/100 
+2025-08-21 12:47:38,835 INFO: Train Loss: 0.1110, Accuracy: 0.9559, AUC: 0.9906 
+2025-08-21 12:47:54,910 INFO: Test Loss: 0.2355, Accuracy: 0.9218, AUC: 0.9770 
+2025-08-21 12:47:54,910 INFO: EarlyStopping counter: 5 out of 10 
+2025-08-21 12:47:54,910 INFO: Epoch 6/100 
+2025-08-21 12:54:31,515 INFO: Train Loss: 0.1029, Accuracy: 0.9597, AUC: 0.9918 
+2025-08-21 12:54:47,599 INFO: Test Loss: 0.2040, Accuracy: 0.9193, AUC: 0.9758 
+2025-08-21 12:54:47,599 INFO: EarlyStopping counter: 6 out of 10 
+2025-08-21 12:54:47,599 INFO: Epoch 7/100 
+2025-08-21 13:01:24,062 INFO: Train Loss: 0.0977, Accuracy: 0.9622, AUC: 0.9926 
+2025-08-21 13:01:40,140 INFO: Test Loss: 0.2641, Accuracy: 0.9198, AUC: 0.9748 
+2025-08-21 13:01:40,141 INFO: EarlyStopping counter: 7 out of 10 
+2025-08-21 13:01:40,141 INFO: Epoch 8/100 
+2025-08-21 13:08:16,669 INFO: Train Loss: 0.0933, Accuracy: 0.9627, AUC: 0.9933 
+2025-08-21 13:08:32,747 INFO: Test Loss: 0.3203, Accuracy: 0.9156, AUC: 0.9734 
+2025-08-21 13:08:32,748 INFO: EarlyStopping counter: 8 out of 10 
+2025-08-21 13:08:32,748 INFO: Epoch 9/100 
+2025-08-21 13:15:09,516 INFO: Train Loss: 0.0879, Accuracy: 0.9658, AUC: 0.9940 
+2025-08-21 13:15:25,594 INFO: Test Loss: 0.2572, Accuracy: 0.9221, AUC: 0.9735 
+2025-08-21 13:15:25,594 INFO: EarlyStopping counter: 9 out of 10 
+2025-08-21 13:15:25,594 INFO: Epoch 10/100 
+2025-08-21 13:22:02,257 INFO: Train Loss: 0.0837, Accuracy: 0.9679, AUC: 0.9945 
+2025-08-21 13:22:18,332 INFO: Test Loss: 0.2799, Accuracy: 0.9178, AUC: 0.9728 
+2025-08-21 13:22:18,332 INFO: EarlyStopping counter: 10 out of 10 
+2025-08-21 13:22:18,332 INFO: Early stopping 
+2025-08-21 13:22:18,556 INFO: best_epoch: 0 
+2025-08-21 13:22:18,557 INFO: val_loss: -0.9839297250511959 
+2025-08-21 13:22:18,561 INFO: testing .... 
+2025-08-21 13:22:34,644 INFO: Test Loss: 0.1830, Accuracy: 0.9302, AUC: 0.9837 
